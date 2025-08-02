@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Testimonials-Website/static/css/main.9ad67238.css",
+    "main.js": "/Testimonials-Website/static/js/main.ea13026f.js",
+    "index.html": "/Testimonials-Website/index.html",
+    "main.9ad67238.css.map": "/Testimonials-Website/static/css/main.9ad67238.css.map",
+    "main.ea13026f.js.map": "/Testimonials-Website/static/js/main.ea13026f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9ad67238.css",
+    "static/js/main.ea13026f.js"
+  ]
+}
